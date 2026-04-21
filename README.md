@@ -40,3 +40,9 @@ It was built to practice core Java concepts including OOP, classes, methods, and
 2.Open the project in your IDE (Intelij IDEA)
 
 3.Run the main class
+
+**Limitations**
+
+- No database (data is not persisted)
+
+- No encryption (for learning purposes only)
