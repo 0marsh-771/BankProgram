@@ -4,18 +4,15 @@ public class main {
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
 
-        BankActions bankActions = new BankActions();
-        Login login = new Login("omar3434@gmail.com", 0000);
-        login.checkAccount(scanner);
+        BankActions bankActions = new BankActions(scanner, "random3434@gmail.com", 0000);
 
-        double balance = 50.25;
-        boolean isOpened = true;    
+        boolean isAuthenticated = bankActions.isAuthenticated();
 
         System.out.println("-----------------");
         System.out.println("JAVA BANK PROGRAM");
         System.out.println("-----------------");
 
-        while (isOpened) {
+        while (isAuthenticated) {
             System.out.println("----------------------------------");
             System.out.println("What Would You Like To Do?");
             System.out.println("----------------------------------");
@@ -29,10 +26,10 @@ public class main {
             scanner.nextLine();
 
             switch (choice) {
-                case 1 -> bankActions.showBalance(balance);
-                case 2 -> balance = bankActions.withDraw(balance, scanner);
-                case 3 -> balance = bankActions.topUp(balance, scanner);
-                case 4 -> isOpened = false;
+                case 1 -> bankActions.showBalance();
+                case 2 -> bankActions.withDraw();
+                case 3 -> bankActions.topUp();
+                case 4 -> isAuthenticated = false;
                 default -> System.out.println("This choice does not exist. Please try again!");
             }
         }
