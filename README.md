@@ -22,6 +22,7 @@ It was built to practice core Java concepts including OOP, classes, methods, and
 **Technologies Used**
 
 -Java (Core Java)
+
 -OOP (Object-Oriented-Programming)
 
 **SCREENSHOTS**
