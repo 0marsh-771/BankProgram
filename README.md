@@ -1,13 +1,13 @@
-#Console Bank Application (Java)
+**Console Bank Application (Java)**
 
-##Overview
+**Overview**
 
 This is a simple console-based banking application written in Java.
 The project simulates basic banking operations such as user authentication and balance managment.
 
 It was built to practice core Java concepts including OOP, classes, methods, and program structure.
 
-##Features
+**Features**
 
 -User Login
 
@@ -19,12 +19,12 @@ It was built to practice core Java concepts including OOP, classes, methods, and
 
 -Logout functionality
 
-##Technologies Used
+**Technologies Used**
 
 -Java (Core Java)
 -OOP (Object-Oriented-Programming)
 
---Screenshots
+**Screenshots**
 
 <img width="1227" height="725" alt="Screenshot from 2026-04-21 18-34-11" src="https://github.com/user-attachments/assets/5ecee3e7-66ef-4847-aaf1-21af9c539170" />
 
